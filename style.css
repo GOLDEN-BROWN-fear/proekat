@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.one {
+    margin-top: 30px;
+    margin-left: 112px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+}
+
+.two {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+}
+
+.three {
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.aha {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    margin-left: 590px;
+}
+
+.five {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin-top: 91px;
+}
+
+.four {
+    border: 2px solid lime;
+    padding: 20px;
+    width: 550px;
+    height: 333px;
+    font-size: 26px;
+}
+
+.silka {
+    background-color: limegreen;
+    color: white;
+    padding: 20px;
+    border: 1px solid transparent;
+    border-radius: 3px;
+}
+
+.four1 {
+    display: flex;
+    gap: 74px;
+    justify-content: center;
+    margin-top: 181px;
+}
+
+.width {
+    width: 592px;
+    height: 334px;
+}
+
+h2 {
+    margin: 50px;
+    text-align: center;
+    font-size: 36px;
+}
+iframe{
+
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.hover {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.bola{
+    border: 2px solid grey;
+    width: 384px;
+    height: 358px;
+    padding: 40px;
+    font-size: 25px;
+    transition: 0.8s ease;
+}
+.bola:hover{
+    background-color: limegreen;
+    color: white;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 150px;
+}
+.boom{
+    text-align: center;
+}
+.joja{
+   margin-left: 150px;
+}
+.google{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.doda{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.face{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
